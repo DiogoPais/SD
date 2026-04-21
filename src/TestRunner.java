@@ -263,7 +263,7 @@ public class TestRunner {
 
     // TESTE 4: CACHE
     private static void testeCache() throws Exception {
-        System.out.println("\n=== TESTE 5: CACHE ===\n");
+        System.out.println("\n=== TESTE 4: CACHE ===\n");
 
         BibliotecaCliente cliente = new BibliotecaCliente(HOST, PORT);
         cliente.start();
@@ -307,7 +307,7 @@ public class TestRunner {
 
     // TESTE 5: SUBSCRICOES
     private static void testeSubscricoes() throws Exception {
-        System.out.println("\n=== TESTE 6: SUBSCRICOES ===\n");
+        System.out.println("\n=== TESTE 5: SUBSCRICOES ===\n");
 
         System.out.println("Teste 6.1: Vendas Simultaneas");
 
